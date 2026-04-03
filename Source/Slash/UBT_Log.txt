@@ -1,0 +1,72 @@
+Log started at 03/25/2026 15:33:45 (2026-03-25T07:33:45Z)
+Resolved project argument F:\Unreal Project\Slash\Slash.uproject to F:\Unreal Project\Slash\Slash.uproject
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\zoujunkai\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\zoujunkai\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\zoujunkai\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (F:\Unreal Project\Slash\Intermediate\Build\XmlConfigCache.bin): C:\Users\zoujunkai\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (F:\Unreal Project\Slash\Intermediate\Build\XmlConfigCache.bin): F:\Unreal Project\Slash\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (F:\Unreal Project\Slash\Intermediate\Build\XmlConfigCache.bin): C:\Users\zoujunkai\AppData\Local\UnrealEngine\Intermediate\Build\UnrealBuildTool.Env.BuildConfiguration.xml
+Setting temp directory to 'C:\Users\zoujunkai\AppData\Local\Temp\UnrealBuildTool\e1e2be89'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+Found Windows 10 SDK version 10.0.19041.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.19041.0 at C:\Program Files (x86)\Windows Kits\10
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.19041.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+Command line: "F:\Program Files\Epic Games\UE_5.6\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" SlashEditor Win64 Development "-Project=F:\Unreal Project\Slash\Slash.uproject" -WaitMutex -FromMSBuild
+Log file: C:\Users\zoujunkai\AppData\Local\UnrealBuildTool\Log.txt
+Deleting old log file: C:\Users\zoujunkai\AppData\Local\UnrealBuildTool\Log-backup-2024.09.23-11.37.34.txt
+
+Generated code is up to date.
+PickUpInterface.cpp: Prerequisite F:\Unreal Project\Slash\Source\Slash\Private\Interfaces\PickUpInterface.cpp is newer than the last execution of the action: 03/25/2026 15:33:35 vs 03/25/2026 15:32:11
+UnrealEditor-Slash.dll: Produced item "F:\Unreal Project\Slash\Binaries\Win64\UnrealEditor-Slash.pdb" doesn't exist.
+SlashEditor.target: Produced item "F:\Unreal Project\Slash\Binaries\Win64\SlashEditor.target" doesn't exist.
+SlashEditor.target: Produced item "F:\Unreal Project\Slash\Binaries\Win64\UnrealEditor.modules" doesn't exist.
+UnrealEditor-Slash.lib: Prerequisite PickUpInterface.cpp is produced by outdated action.
+Checking for live coding mutex: Global\LiveCoding_F++Program Files+Epic Games+UE_5.6+Engine+Binaries+Win64+UnrealEditor.exe
+Deleting outdated item: F:\Unreal Project\Slash\Intermediate\Build\Win64\x64\UnrealEditor\Development\Slash\UnrealEditor-Slash.lib
+Building SlashEditor...
+Using Visual Studio 2022 14.38.33141 toolchain (F:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130) and Windows 10.0.19041.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from Slash unity file: Slash.cpp, BreakableActor.cpp, BaseCharacter.cpp, SlashAnimInstance.cpp, SlashCharacter.cpp, AttributeComponent.cpp, Enemy.cpp, HealthBar.cpp, HealthBarComponent.cpp, SlashHUD.cpp, SlashOverlay.cpp, HitInterface.cpp, PickUpInterface.cpp, Item.cpp, Soul.cpp, Treasure.cpp, Weapon.cpp, Bird.cpp
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  Storage capacity 40Gb
+  RootDir C:\ProgramData\Epic\UnrealBuildAccelerator
+Deleting old log file: C:\Users\zoujunkai\AppData\Local\UnrealBuildTool\Log-backup-2026.03.23-06.56.29.uba
+---- Starting trace: 260325_153346 ----
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+------ Building 4 action(s) started ------
+[1/4] Compile [x64] PickUpInterface.cpp
+[2/4] Link [x64] UnrealEditor-Slash.lib
+  正在创建库 F:/Unreal Project/Slash/Intermediate/Build/Win64/x64/UnrealEditor/Development/Slash/UnrealEditor-Slash.lib 和对象 F:/Unreal Project/Slash/Intermediate/Build/Win64/x64/UnrealEditor/Development/Slash/UnrealEditor-Slash.exp
+[3/4] Link [x64] UnrealEditor-Slash.dll
+[4/4] WriteMetadata SlashEditor.target (UBA disabled)
+Trace written to file C:/Users/zoujunkai/AppData/Local/UnrealBuildTool/Log.uba with size 3.2kb
+Total time in Unreal Build Accelerator local executor: 1.48 seconds
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Timeline:
+[  0.000]  +0.399 Main
+   0.086          [  0.086]  +0.084 Apply XmlConfig
+   0.233          [  0.233]  +0.165 RegisterPlatforms
+[  0.399]  +1.793 BuildMode
+   0.430          [  0.031]  +0.141 Creating MakeFile for SlashEditor
+   0.584          [  0.184]  +0.063 Preparing ActionGraph
+   0.650          [  0.250]  +1.510 Executing ActionGraph
+   2.161          [  1.761]  +0.000 Deploying targets
+   2.163          [  1.763]  +0.030 Saving caches
+[  2.193]  +0.000 TelemetryService.FlushEvents
+[  2.194]
+
+Result: Succeeded
+Total execution time: 2.19 seconds
